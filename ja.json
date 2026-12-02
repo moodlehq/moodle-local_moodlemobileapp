@@ -2009,7 +2009,7 @@
     "core.confirmremoveselectedfiles": "これは選択したファイルを完全に削除します。あなたは元に戻せません。",
     "core.connectandtryagain": "インターネットに接続して再度お試しください。",
     "core.connectionlost": "サイトへの接続が切れました。",
-    "core.considereddigitalminor": "あなたがこのサイトでアカウントを作成するには若すぎます。",
+    "core.considereddigitalminor": "あなたはこのサイトでアカウントを作成するには若すぎます。",
     "core.contactsupport": "サポート問い合わせ先",
     "core.contactverb": "連絡先",
     "core.content": "コンテンツ",
