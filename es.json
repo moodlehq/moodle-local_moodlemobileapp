@@ -684,7 +684,7 @@
     "addon.mod_forum.numreplies": "{{numreplies}} respuestas",
     "addon.mod_forum.pindiscussion": "Fijar esta discusión",
     "addon.mod_forum.pinupdated": "La opción de fijación ha sido actualizada.",
-    "addon.mod_forum.postaddedsuccess": "Su mensaje ha sido añadido con éxito.",
+    "addon.mod_forum.postaddedsuccess": "Mensaje añadido.",
     "addon.mod_forum.postingroup": "Publicando en grupo \"{{groupname}}\".",
     "addon.mod_forum.postisprivatereply": "Esta es una respuesta privada. Solo lo pueden ver usted y cualquier persona que tenga la capacidad de ver respuestas privadas, como profesores o administradores.",
     "addon.mod_forum.posttoforum": "Enviar al foro",

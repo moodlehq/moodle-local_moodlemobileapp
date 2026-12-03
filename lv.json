@@ -346,6 +346,7 @@
     "addon.mod_assign.attempthistory": "Iepriekšējie mēģinājumi",
     "addon.mod_assign.attemptnumber": "Mēģinājuma numurs",
     "addon.mod_assign.attemptreopenmethod": "Papildu mēģinājumi",
+    "addon.mod_assign.attemptreopenmethod_automatic": "Automātiski",
     "addon.mod_assign.attemptreopenmethod_manual": "Manuāli",
     "addon.mod_assign.attemptreopenmethod_none": "Nekad",
     "addon.mod_assign.attemptreopenmethod_untilpass": "Automātiski līdz izpildīts",
