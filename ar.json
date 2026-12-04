@@ -468,6 +468,7 @@
     "addon.mod_assign_feedback_comments.overallcomment": "التعليق العام",
     "addon.mod_assign_feedback_comments.pluginname": "تعليقات الإفادة",
     "addon.mod_assign_feedback_editpdf.markerfeedback": "إفادة المصحح ({{$a}})",
+    "addon.mod_assign_feedback_editpdf.markernumberfeedback": "إفادة المصحح {{$a}}",
     "addon.mod_assign_feedback_editpdf.overallfeedback": "الإفادة العامة",
     "addon.mod_assign_feedback_editpdf.pluginname": "التعليق على PDF",
     "addon.mod_assign_feedback_file.markerfile": "ملف المصحح ({{$a}})",
