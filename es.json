@@ -2833,7 +2833,7 @@
     "core.question.answersaved": "Respuesta guardada",
     "core.question.cannotdeterminestatus": "No se puede determinar el estado.",
     "core.question.certainty": "Certeza",
-    "core.question.certainty_help": "La calificación basada en certeza requiere que indique cómo de seguro está con su respuesta. Los niveles disponibles son:\n\nNivel de certeza | C = 1 (No está seguro) | C = 2 (Seguro a medias) | C = 3 (Bastante seguro)\n------------------- | ------------ | --------- | ----------------\nMarque si es correcto | 1 | 2 | 3\nMarque si está mal | 0 | -2 | -6\nProbabilidad correcta | <67% | 67-80% | > 80%\n\nLas mejores notas se obtienen reconociendo la incertidumbre. Por ejemplo, si cree que hay más de 1 entre 3 posibilidades de estar equivocado, debe introducir C = 1 y evitar el riesgo de una puntuación negativa.",
+    "core.question.certainty_help": "La calificación basada en certeza requiere que indique cómo de seguro está con su respuesta. Los niveles disponibles son:\n\nNivel de certeza | C=1 (No está seguro) | C=2 (Seguro a medias) | C=3 (Bastante seguro)\n------------------- | ------------ | --------- | ----------------\nPuntuación si es correcta | 1 | 2 | 3\nPuntuación si es incorrecta | 0 | -2 | -6\nProbabilidad de acierto | <67 % | 67-80 % | >80 %\n\nLas mejores puntuaciones se obtienen reconociendo la incertidumbre. Por ejemplo, si cree que hay más de 1 probabilidad entre 3 de equivocarse, debería introducir C=1 y evitar el riesgo de una puntuación negativa.",
     "core.question.complete": "Finalizado",
     "core.question.correct": "Correcta",
     "core.question.errorattachmentsnotsupportedinsite": "Su sitio aún no admite adjuntos en sus respuestas.",
