@@ -1893,6 +1893,7 @@
     "assets.mimetypes.group:audio": "Pliki audio",
     "assets.mimetypes.group:document": "Pliki dokumentów",
     "assets.mimetypes.group:html_audio": "Pliki audio standardowo wspierane przez przeglądarki",
+    "assets.mimetypes.group:html_track": "Pliki ścieżek HTML",
     "assets.mimetypes.group:html_video": "Pliki wideo standardowo wspierane przez przeglądarki",
     "assets.mimetypes.group:image": "Pliki obrazów",
     "assets.mimetypes.group:media_source": "Media strumieniowe",
