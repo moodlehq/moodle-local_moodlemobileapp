@@ -2945,7 +2945,7 @@
     "core.settings.estimatedfreespace": "Процењени слободан простора",
     "core.settings.filesystemroot": "Основни директоријум система датотека",
     "core.settings.fontsize": "Величина текста",
-    "core.settings.fontsizecharacter": "А",
+    "core.settings.fontsizecharacter": "A",
     "core.settings.forced": "Закључано",
     "core.settings.forcedsetting": "Ово подешавање је наметнуто конфигурацијом вашег сајта.",
     "core.settings.general": "Опште",
