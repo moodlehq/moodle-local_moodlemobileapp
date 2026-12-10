@@ -188,6 +188,8 @@
     "addon.enrol_guest.guestaccess_withoutpassword": "Ruigheachd aoighe",
     "addon.enrol_guest.guestaccess_withpassword": "Tha facal-faire a dhìth airson ruigheachd aoighe",
     "addon.enrol_guest.passwordinvalid": "Facal-faire ruigheachd ceàrr, feuch a-rithist.",
+    "addon.enrol_self.password": "Iuchair clàraidh",
+    "addon.enrol_self.pluginname": "Fèin-chlàradh",
     "addon.messages.acceptandaddcontact": "Gabh ris agus cuir ri luchd-aithne",
     "addon.messages.addcontact": "Cuir neach-aithne ris",
     "addon.messages.addcontactconfirm": "Bheil thu da-rìreabh airson {{$a}} a chur ris an luchd-aithne agad?",
