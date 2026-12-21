@@ -11244,6 +11244,7 @@ export type AddonModForumSetForumSubscriptionWSResponse = {
     capabilities: {
         viewdiscussions: boolean; // Viewdiscussions.
         create: boolean; // Create.
+        selfenrol: boolean; // Selfenrol.
         subscribe: boolean; // Subscribe.
         grade: boolean; // Grade.
     };
@@ -11295,6 +11296,7 @@ export type AddonModForumSetForumTrackingWSResponse = {
     capabilities: {
         viewdiscussions: boolean; // Viewdiscussions.
         create: boolean; // Create.
+        selfenrol: boolean; // Selfenrol.
         subscribe: boolean; // Subscribe.
         grade: boolean; // Grade.
     };
@@ -11372,6 +11374,7 @@ export type AddonModForumSetPinStateWSResponse = {
         };
     };
     times: {
+        created?: number; // Created.
         modified: number; // Modified.
         start: number; // Start.
         end: number; // End.
@@ -11455,6 +11458,7 @@ export type AddonModForumSetSubscriptionStateWSResponse = {
         };
     };
     times: {
+        created?: number; // Created.
         modified: number; // Modified.
         start: number; // Start.
         end: number; // End.
@@ -11517,6 +11521,7 @@ export type AddonModForumToggleFavouriteStateWSResponse = {
         };
     };
     times: {
+        created?: number; // Created.
         modified: number; // Modified.
         start: number; // Start.
         end: number; // End.
