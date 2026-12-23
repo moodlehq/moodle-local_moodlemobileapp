@@ -1975,7 +1975,7 @@
     "core.back": "Atrás",
     "core.block.blocks": "Bloques",
     "core.block.noblocks": "No se encontraron bloques!",
-    "core.block.opendrawerblocks": "Abrir cajón del bloque",
+    "core.block.opendrawerblocks": "Abrir panel del bloque",
     "core.browser": "Navegador",
     "core.bynameondate": "por {{$a.name}} - {{$a.date}}",
     "core.calculating": "Calculando",
