@@ -970,7 +970,7 @@
     "addon.mod_scorm.completed": "Completado",
     "addon.mod_scorm.contents": "Contidos",
     "addon.mod_scorm.dataattemptshown": "Estes datos pertencen ao intento número {{number}}.",
-    "addon.mod_scorm.enter": "Introducir",
+    "addon.mod_scorm.enter": "Entrar",
     "addon.mod_scorm.errorcreateofflineattempt": "Produciuse un erro ao crear un novo intento sn conexión. Ténteo de novo.",
     "addon.mod_scorm.errordownloadscorm": "Produciuse un erro ao descargar o SCORM: «{{name}}».",
     "addon.mod_scorm.errorgetscorm": "Produciuse un erro ao obter os datos do SCORM.",
