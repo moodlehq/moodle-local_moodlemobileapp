@@ -1,4 +1,6 @@
 {
+    "addon.enrol_self.password": "Clau d'inscripcion",
+    "addon.enrol_self.pluginname": "Autoinscripcion",
     "addon.mod_assign.addattempt": "Permete un aute intent",
     "addon.mod_assign.addnewattempt": "Afegir un nau intent",
     "addon.mod_assign.addnewattemptfromprevious": "Afegir un nau intent basat en enviament anterior",
