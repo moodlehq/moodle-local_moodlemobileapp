@@ -24,6 +24,7 @@
     "addon.mod_assign.editingstatus": "Estat dera edicion",
     "addon.mod_assign.editsubmission": "Editar er enviament",
     "addon.mod_forum.advanced": "Auançat",
+    "addon.mod_quiz.marks": "Punts",
     "core.accounts": "Compdes",
     "core.activities": "Activitats",
     "core.add": "Agregar",
@@ -36,9 +37,12 @@
     "core.back": "Endarrèr",
     "core.comments.addcomment": "Agregar un comentari...",
     "core.courses.availablecourses": "Corsi disponibles",
+    "core.courses.enrolme": "Inscríuer-me en aguest cors",
     "core.courses.frontpage": "Pàgina frontau",
     "core.courses.ignore": "Ignorar",
     "core.courses.mymoodle": "Tauler",
+    "core.courses.notenrollable": "Non te pòs inscríuer en aguest cors.",
+    "core.dataprivacy.statuscancelled": "Anullat",
     "core.decsep": ".",
     "core.listsep": ";",
     "core.login.accounts": "Compdes",
@@ -48,5 +52,6 @@
     "core.settings.debugdisplay": "Mostrar messatges de depuracion",
     "core.sitemaintenance": "Aguest lòc ei actuamnent en manteniment e no ei disponible",
     "core.user.address": "Adreça",
-    "freemium.accept": "Acceptar"
+    "freemium.accept": "Acceptar",
+    "workplace.catalogue.catalogue": "Catalòg"
 }

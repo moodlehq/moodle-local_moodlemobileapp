@@ -1,6 +1,12 @@
 {
+    "core.activities": "Àwọn ìgbòkègbodò",
+    "core.add": "Fi kún",
+    "core.comments.addcomment": "Fi àlàyé kún...",
     "core.decsep": ".",
     "core.firstdayofweek": "1",
     "core.labelsep": ":",
-    "core.listsep": ","
+    "core.listsep": ",",
+    "core.login.add": "Fi kún",
+    "core.user.address": "Àdírẹ́sì",
+    "freemium.accept": "Gbà"
 }
