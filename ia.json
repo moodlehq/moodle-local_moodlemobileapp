@@ -727,7 +727,7 @@
     "addon.mod_lesson.submit": "Submitter",
     "addon.mod_lesson.teacherjumpwarning": "Un salto {{$a.cluster}} o un salto {{$a.unseen}} es usate in iste lection. Le salto al pagina sequente essera usate in su loco. Identifica te como studente pro testar iste saltos.",
     "addon.mod_lesson.teacherongoingwarning": "Le punctuage in curso es monstrate solmente pro le studente. Identifica te como studente pro testar le punctuage in curso.",
-    "addon.mod_lesson.teachertimerwarning": "Le temporisator functiona solmente pro studentes. Testa le temporisator per aperir un session como studente.",
+    "addon.mod_lesson.teachertimerwarning": "Le temporisator (chronometro) functiona solmente pro studentes. Testa le temporisator per aperir un session como studente.",
     "addon.mod_lesson.thatsthecorrectanswer": "Illo es le responsa correcte",
     "addon.mod_lesson.thatsthewronganswer": "Illo es le responsa errate",
     "addon.mod_lesson.timeremaining": "Tempore remanente",
